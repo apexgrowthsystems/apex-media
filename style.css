@@ -155,3 +155,12 @@ footer.site ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;ga
 h1{font-size:clamp(2.3rem,5.4vw,4rem)}
 .btn{white-space:nowrap}
 @media (max-width:520px){.logo{font-size:.95rem}header.site .wrap{gap:.75rem}.btn-sm{padding:.5rem .9rem;font-size:.85rem}}
+
+/* proof + titled strips (Dec 18) */
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.proof>div{background:rgba(255,255,255,.82);border:1px solid #fff;border-top:4px solid var(--sun);border-radius:var(--radius);box-shadow:var(--shadow);backdrop-filter:blur(8px);padding:1.5rem}
+.stat{font-size:clamp(2.2rem,4.6vw,3.2rem);font-weight:850;font-stretch:112%;color:var(--deep);line-height:1;margin:0 0 .5rem}
+.proof h3{color:var(--sky);font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+.proof p:not(.stat),.strip p,.proof-note p{color:var(--ink-soft);margin:.5rem 0 0;font-size:.98rem}
+.strip,.proof-note{padding:1.3rem 1.5rem;margin-top:1.1rem}
+@media (max-width:760px){.proof{grid-template-columns:1fr}}
